@@ -1,0 +1,79 @@
+.deliver-page {
+    background: #ffffff;
+    font-family: 'Poppins', sans-serif;
+} 
+/* --- CARD SIZE REDUCE --- */
+.food-card {
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    transition: 0.3s ease-in-out;
+}
+
+/* Small 2 cards left */
+.small-card {
+    height: 200px;   /* reduced size */
+}
+
+/* Center big card */
+.big-card {
+    height: 420px;   /* reduced size */
+}
+
+/* Tall card right */
+.tall-card {
+    height: 420px;   /* reduced size */
+}
+
+/* --- MOVE TEXTS DOWN --- */
+.move-down {
+    margin-top: 40px;   /* Adjust here if you need more */
+}
+
+/* Responsive fix */
+@media(max-width: 992px){
+    .big-card,
+    .tall-card {
+        height: 350px;
+    }
+}
+
+.small-img {
+    width: 60%;   /* size reduce */
+    max-width: 200px;  /* optional: limit maximum size */
+}
+
+.custom-right {
+    margin-left: 50px;   /* increase if you want more */
+}
+
+.delivery-img {
+    max-width: 180px;    /* reduce image size */
+    margin-top: 10px;
+}
+
+@media (max-width: 992px) {
+    .delivery-img {
+        max-width: 180px;  /* mobile responsive */
+    }
+}
+
+.row.align-items-center {
+    align-items: start !important;
+}
+
+.row.align-items-center > div {
+    margin-top: 20px;
+}
+
+@media(max-width: 992px){
+    .custom-right {
+        margin-left: 0 !important;
+    }
+
+    .row.align-items-center > div {
+        text-align: center;
+        margin-top: 15px !important;
+    }
+}
